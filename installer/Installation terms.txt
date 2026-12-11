@@ -1,0 +1,82 @@
+﻿PIMS 1.3.0 B5 — WINDOWS INSTALLATION TERMS
+
+Read these terms before installing. The MIT license covers PIMS-authored code. Separate terms cover third-party components. Nothing here limits the rights granted by the MIT license to PIMS-authored code or by applicable third-party open-source licenses to their own code.
+
+MICROSOFT DISTRIBUTABLE CODE
+The Windows package contains Microsoft runtime code, including VCRUNTIME140.dll and VCRUNTIME140_1.dll, supplied with the official CPython Windows distribution. Microsoft retains its rights in its code. PIMS is not sponsored, endorsed, or supplied by Microsoft.
+
+By accepting this installer, you agree, with respect to Microsoft Distributable Code only, to comply with its applicable license terms and the following protective conditions:
+* Use and distribute the Microsoft code only as authorized by the applicable Microsoft terms and with software providing substantial independent functionality. Do not redistribute it as a standalone product under the PIMS license.
+* Preserve Microsoft's copyright, trademark and patent notices; do not represent the code or your program as endorsed by Microsoft.
+* Do not distribute the code for unauthorized platforms or with malicious, deceptive or unlawful programs.
+* Do not modify or distribute Microsoft's code under terms requiring its source disclosure or allowing modification where those terms are not authorized by Microsoft.
+* If you redistribute an application containing the Microsoft code, require your distributors and external users to agree to the applicable protective terms, and comply with any other applicable Microsoft redistribution conditions. These conditions do not apply to PIMS-authored source or to unrelated open-source components.
+
+Microsoft's published license directory: https://visualstudio.microsoft.com/license-terms/
+Microsoft's redistribution guidance: https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files
+
+PIMS is provided without warranty; users are responsible for checking their records and maintaining independent backups. Use only your own PIMS-generated backups. PIMS is not intended for safety-critical or mission-critical operations. No continuing maintenance or support is guaranteed. Nothing excludes rights or liabilities that cannot lawfully be excluded.
+
+The complete MIT license and the original CPython Windows conditions follow. The complete CPython license and collected third-party notices are installed in ThirdPartyNotices and accompany the distribution.
+
+MIT License
+
+Copyright (c) 2026 Project Seraph
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Additional Conditions for this Windows binary build
+---------------------------------------------------
+
+This program is linked with and uses Microsoft Distributable Code,
+copyrighted by Microsoft Corporation. The Microsoft Distributable Code
+is embedded in each .exe, .dll and .pyd file as a result of running
+the code through a linker.
+
+If you further distribute programs that include the Microsoft
+Distributable Code, you must comply with the restrictions on
+distribution specified by Microsoft. In particular, you must require
+distributors and external end users to agree to terms that protect the
+Microsoft Distributable Code at least as much as Microsoft's own
+requirements for the Distributable Code. See Microsoft's documentation
+(included in its developer tools and on its website at microsoft.com)
+for specific details.
+
+Redistribution of the Windows binary build of the Python interpreter
+complies with this agreement, provided that you do not:
+
+- alter any copyright, trademark or patent notice in Microsoft's
+Distributable Code;
+
+- use Microsoft's trademarks in your programs' names or in a way that
+suggests your programs come from or are endorsed by Microsoft;
+
+- distribute Microsoft's Distributable Code to run on a platform other
+than Microsoft operating systems, run-time technologies or application
+platforms; or
+
+- include Microsoft Distributable Code in malicious, deceptive or
+unlawful programs.
+
+These restrictions apply only to the Microsoft Distributable Code as
+defined above, not to Python itself or any programs running on the
+Python interpreter. The redistribution of the Python interpreter and
+libraries is governed by the Python Software License included with this
+file, or by other licenses as marked.
