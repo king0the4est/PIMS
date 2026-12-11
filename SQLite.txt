@@ -1,0 +1,1 @@
+SQLite 3.55.0; public domain. Official source and copyright information: https://www.sqlite.org/copyright.html . Official Windows x64 archive SHA3-256: 5f7a30b2c16df8173222e9f2d32713ee894c0b8bc71e378d5880043ed3820a14

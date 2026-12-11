@@ -1,0 +1,1 @@
+Collected upstream license materials from the isolated Windows build environment. This folder can include build-only packages; the dependency evidence and packaged archive must be reviewed to establish complete redistribution notices. PIMS itself uses MIT; third-party components retain their own terms.
