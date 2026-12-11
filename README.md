@@ -1,4 +1,4 @@
-# PIMS — Public Inventory Management System
+# PIMS — Personal Inventory Management System
 
 ![Official PIMS artwork](assets/pims.png)
 
